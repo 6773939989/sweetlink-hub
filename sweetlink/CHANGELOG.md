@@ -3,6 +3,56 @@
 Questo è il testo che Home Assistant mostra quando propone un aggiornamento. Una voce per versione,
 la più recente in cima, scritta per chi ha l'impianto in casa e non per chi lo sviluppa.
 
+## 0.1.77
+
+- Il pulsante «Configurazione Avanzata» porta al nuovo indirizzo della configurazione di Sweetplace.
+
+## 0.1.76
+
+- «Consenti l'accesso» funziona anche con le versioni più nuove di Home Assistant: l'assistenza Sweetplace e
+  l'installatore entrano con un utente loro, `admin-codice` e `installatore-codice`, che Sweetlink tiene chiuso
+  finché non apri tu.
+- Il permesso si spegne dopo trenta minuti senza attività, e comunque dopo due ore.
+- Mentre il permesso è aperto, chi entra trova il pulsante «Configurazione Avanzata», che apre da remoto la
+  configurazione di Sweetplace.
+
+## 0.1.75
+
+- Nella pagina di Sweetlink in Home Assistant anche chi amministra Home Assistant trova in cima la sezione «Accesso da
+  remoto», con l'indirizzo e l'ID di claim da copiare.
+- Se Home Assistant non accetta le impostazioni di Google della tua casa, l'assistenza di Sweetplace riceve un avviso e
+  può sistemarle.
+
+## 0.1.74
+
+- Nella pagina di Sweetlink in Home Assistant c'è la sezione «Accesso da remoto»: l'indirizzo con cui entri in casa da
+  fuori, ora cliccabile, e, se sei l'intestatario, l'ID di claim con il pulsante per copiarlo. Ti serve, insieme
+  all'email con cui hai registrato Sweetplace, per collegare la casa a Google e ad Alexa.
+
+## 0.1.73
+
+- Se il cambio di NetDaemon o dello Z-Wave sulla copia di Sweetplace si ferma a metà, l'assistenza di Sweetplace può
+  riprovarlo, a nome tuo, con un comando solo: Sweetlink toglie da solo ciò che il tentativo fermato ha lasciato e rifà
+  il cambio da capo. Durante il nuovo tentativo le automazioni, o lo Z-Wave, si fermano per qualche minuto, come nel cambio.
+
+## 0.1.72
+
+- Il cambio di NetDaemon sulla copia di Sweetplace non si ferma più a metà per colpa del registro che
+  NetDaemon scrive mentre lavora. Se l'assistenza di Sweetplace riporta NetDaemon com'era, quel registro
+  resta in casa: serve a capire cosa è successo.
+
+## 0.1.71
+
+- Sweetlink sa portare NetDaemon, il programma che fa girare le automazioni della tua casa, sulla copia di
+  Sweetplace, e riportarlo indietro se serve. Lo fa l'assistenza di Sweetplace, a nome tuo, solo quando lo
+  decide: finché non succede, in casa non cambia niente. Durante il cambio le automazioni si fermano per
+  qualche minuto.
+- Se in casa ci sono due NetDaemon installati, Sweetlink usa quello di Sweetplace.
+
+## 0.1.70
+
+- Nessun cambiamento nel funzionamento: è stata corretta una nota interna del codice.
+
 ## 0.1.69
 
 - Se Cloudflare non riconosce più il collegamento verso Internet dell'apparecchio, Sweetlink se ne accorge
