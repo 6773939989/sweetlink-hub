@@ -3,6 +3,29 @@
 Questo è il testo che Home Assistant mostra quando propone un aggiornamento. Una voce per versione,
 la più recente in cima, scritta per chi ha l'impianto in casa e non per chi lo sviluppa.
 
+## 0.1.80
+
+- Quando premi «Togli l'accesso», chi era nella configurazione di Sweetplace ne esce subito, entro pochi secondi. Per
+  farlo Sweetlink riavvia la connessione da remoto alla casa: per qualche secondo anche Home Assistant aperto da fuori casa
+  perde la connessione e poi la ritrova da solo.
+- Le chiusure automatiche, dopo trenta minuti senza attività o dopo due ore, restano come prima.
+
+## 0.1.79
+
+- Quando consenti l'accesso, al posto del pulsante «Configurazione Avanzata» trovi l'indirizzo della configurazione di
+  Sweetplace scritto per intero, da aprire o da copiare.
+- Con l'accesso dell'installatore aperto puoi scrivere il suo numero in «Telefono Installatore» e mandargli l'indirizzo
+  con «Condividi Whatsapp» o «Condividi Telegram». Il numero resta solo nel browser che stai usando.
+
+## 0.1.78
+
+- Sweetlink sa portare Google Drive Backup, il programma che fa i backup della tua casa, sulla copia di Sweetplace, e
+  riportarlo indietro se serve. Lo fa l'assistenza di Sweetplace, a nome tuo, solo quando lo decide: finché non succede, in
+  casa non cambia niente. Durante il cambio i backup programmati si fermano per un breve tempo.
+- Dopo il cambio i backup restano solo sull'apparecchio finché l'assistenza non ricollega il tuo account di Google Drive.
+- Se in Google Drive Backup un backup è segnato «mai cancellare», o è acceso l'ignorare i backup fatti da altri, il cambio
+  non parte: prima va sistemato.
+
 ## 0.1.77
 
 - Il pulsante «Configurazione Avanzata» porta al nuovo indirizzo della configurazione di Sweetplace.
