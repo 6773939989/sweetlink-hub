@@ -1,9 +1,9 @@
 {
-  "tag": "engine-20261229-7-16b8c36",
-  "commit": "16b8c36ed2dfee71c8e3ac005587ec1ffedeaa27",
+  "tag": "engine-20261229-8-7afdcbd",
+  "commit": "7afdcbd6452c27defcfc27d4b7d7fe82edfd3502",
   "source": "6773939989/SweetPlace_NET",
-  "sha256": "fb36dd10a4119106fde1c9be3b280df6995ef7bba8e2bd7e69b58f77d9fee452",
-  "size": 19441302,
+  "sha256": "7d9536e6e05d56143cee2428966c86a5c67970168ee734fc8a6ade294ae9f7f0",
+  "size": 19441261,
   "channel": "test",
-  "published_at": "2026-12-29T19:54:02Z"
+  "published_at": "2026-12-29T21:59:17Z"
 }
